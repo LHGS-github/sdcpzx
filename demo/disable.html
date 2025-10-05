@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.24" />
+    <meta name="theme" content="VuePress Theme Hope 2.0.0-rc.94" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      [data-theme="dark"] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background: var(--vp-c-bg);
+      }
+    </style>
+    <script>
+      const userMode = localStorage.getItem("vuepress-theme-hope-scheme");
+      const systemDarkMode =
+        window.matchMedia &&
+        window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+      if (userMode === "dark" || (userMode !== "light" && systemDarkMode)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"布局与功能禁用","image":[""],"dateModified":"2025-10-05T10:28:38.000Z","author":[{"@type":"Person","name":"Mr.Hope","url":"https://mister-hope.com"}]}</script><meta property="og:url" content="https://mister-hope.github.io/demo/disable.html"><meta property="og:site_name" content="博客演示"><meta property="og:title" content="布局与功能禁用"><meta property="og:description" content="你可以通过设置页面的 Frontmatter，在页面禁用功能与布局。"><meta property="og:type" content="article"><meta property="og:locale" content="zh-CN"><meta property="og:updated_time" content="2025-10-05T10:28:38.000Z"><meta property="article:tag" content="禁用"><meta property="article:modified_time" content="2025-10-05T10:28:38.000Z"><title>布局与功能禁用 | 博客演示</title><meta name="description" content="你可以通过设置页面的 Frontmatter，在页面禁用功能与布局。">
+    <link rel="preload" href="/assets/style-DuHGKoZd.css" as="style"><link rel="stylesheet" href="/assets/style-DuHGKoZd.css">
+    <link rel="modulepreload" href="/assets/app-kRfeoTCc.js"><link rel="modulepreload" href="/assets/disable.html-DnwIYZjj.js"><link rel="modulepreload" href="/assets/plugin-vue_export-helper-DlAUqK2U.js">
+    <link rel="prefetch" href="/assets/index.html-Buxvm3N3.js" as="script"><link rel="prefetch" href="/assets/intro.html-Bp4MdGiV.js" as="script"><link rel="prefetch" href="/assets/index.html-DgT-_fco.js" as="script"><link rel="prefetch" href="/assets/encrypt.html-qd4sbDIO.js" as="script"><link rel="prefetch" href="/assets/layout.html-BpGq9hSN.js" as="script"><link rel="prefetch" href="/assets/markdown.html-DXLCeYZ8.js" as="script"><link rel="prefetch" href="/assets/page.html-CUXke99e.js" as="script"><link rel="prefetch" href="/assets/cherry.html-DTWv5mK5.js" as="script"><link rel="prefetch" href="/assets/dragonfruit.html-DGqL76Jk.js" as="script"><link rel="prefetch" href="/assets/strawberry.html-DYZJk_RX.js" as="script"><link rel="prefetch" href="/assets/tomato.html-CIRODZNZ.js" as="script"><link rel="prefetch" href="/assets/1.html-BBn2NMBS.js" as="script"><link rel="prefetch" href="/assets/2.html-e8RKI5iY.js" as="script"><link rel="prefetch" href="/assets/3.html-FbxHyyHT.js" as="script"><link rel="prefetch" href="/assets/4.html-LZt3znhM.js" as="script"><link rel="prefetch" href="/assets/1.html-C4KRcYMi.js" as="script"><link rel="prefetch" href="/assets/2.html-D5TFNNcT.js" as="script"><link rel="prefetch" href="/assets/3.html-DygoCxrh.js" as="script"><link rel="prefetch" href="/assets/4.html-D7a2eHSv.js" as="script"><link rel="prefetch" href="/assets/404.html-vMPMaQTO.js" as="script"><link rel="prefetch" href="/assets/index.html-HsWOn9Qu.js" as="script"><link rel="prefetch" href="/assets/index.html-Bv-TscPt.js" as="script"><link rel="prefetch" href="/assets/index.html-DKYlKcBl.js" as="script"><link rel="prefetch" href="/assets/index.html-CvF-Rquy.js" as="script"><link rel="prefetch" href="/assets/index.html-bTAQmaPP.js" as="script"><link rel="prefetch" href="/assets/index.html-DFExC4_8.js" as="script"><link rel="prefetch" href="/assets/index.html-Cafa4Mmi.js" as="script"><link rel="prefetch" href="/assets/index.html-CPJYit4I.js" as="script"><link rel="prefetch" href="/assets/index.html-DLwQWrmr.js" as="script"><link rel="prefetch" href="/assets/index.html-wkSbiagH.js" as="script"><link rel="prefetch" href="/assets/index.html-J_8qc70A.js" as="script"><link rel="prefetch" href="/assets/index.html-sxgt7qan.js" as="script"><link rel="prefetch" href="/assets/index.html-57fqa3gA.js" as="script"><link rel="prefetch" href="/assets/index.html-BgGtqMXC.js" as="script"><link rel="prefetch" href="/assets/index.html-CU8_Wgg3.js" as="script"><link rel="prefetch" href="/assets/index.html-DEowUz-1.js" as="script"><link rel="prefetch" href="/assets/index.html-Cvw5Fl58.js" as="script"><link rel="prefetch" href="/assets/index.html-Dvkv3KkH.js" as="script"><link rel="prefetch" href="/assets/index.html-BlqmjrJ7.js" as="script"><link rel="prefetch" href="/assets/index.html-B2US7cIy.js" as="script"><link rel="prefetch" href="/assets/index.html-DuQ3Zn8N.js" as="script"><link rel="prefetch" href="/assets/index.html-6N1nbrU1.js" as="script"><link rel="prefetch" href="/assets/index.html-Czxk4kQB.js" as="script"><link rel="prefetch" href="/assets/index.html-BnJT2f1A.js" as="script"><link rel="prefetch" href="/assets/index.html-DHN-Bl5-.js" as="script"><link rel="prefetch" href="/assets/index.html-CidWlj-g.js" as="script"><link rel="prefetch" href="/assets/index.html-BoHe-mRl.js" as="script"><link rel="prefetch" href="/assets/index.html-Jwc6IMGv.js" as="script"><link rel="prefetch" href="/assets/index.html-Sxen6RGC.js" as="script"><link rel="prefetch" href="/assets/index.html-DNebgauO.js" as="script"><link rel="prefetch" href="/assets/photoswipe.esm-CKV1Bsxh.js" as="script">
+  </head>
+  <body>
+    <div id="app"><!--[--><!--[--><!--[--><span tabindex="-1"></span><a href="#main-content" class="vp-skip-link sr-only">跳至主要內容</a><!--]--><div class="theme-container no-navbar no-sidebar external-link-icon has-toc" vp-container><!----><!----><div class="toggle-sidebar-wrapper"><span class="arrow start"></span></div><!----><!--[--><main id="main-content" class="vp-page"><!--[--><!----><!----><nav class="vp-breadcrumb disable"></nav><div class="vp-page-title"><h1><iconify-icon class="vp-icon" icon="fa6-solid:gears" sizing="height" height="1em"></iconify-icon>布局与功能禁用</h1><!----><hr></div><!----><div class="" vp-content><!----><div id="markdown-content"><p>你可以通过设置页面的 Frontmatter，在页面禁用功能与布局。</p><!-- more --><p>本页面就是一个示例，禁用了如下功能:</p><ul><li>导航栏</li><li>侧边栏</li><li>路径导航</li><li>页面信息</li><li>贡献者</li><li>编辑此页链接</li><li>更新时间</li><li>上一篇/下一篇 链接</li><li>评论</li><li>页脚</li><li>返回顶部按钮</li></ul></div><!----><!----><!----></div><footer class="vp-page-meta"><!----><div class="vp-meta-item git-info"><!----><!----></div></footer><!----><!----><!----><!--]--></main><!--]--><!----></div><!--]--><!--[--><!----><!--[--><!--]--><!--]--><!--]--></div>
+    <script type="module" src="/assets/app-kRfeoTCc.js" defer></script>
+  </body>
+</html>
